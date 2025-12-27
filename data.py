@@ -1,0 +1,12 @@
+BASE_URL = "https://qa-desk.stand.praktikum-services.ru/api/"
+REGISTER_URL = "signup"
+AUTH_URL = "signin"
+CREATE_LISTING_URL = "create-listing"
+UPDATE_ORDER_URL = "update-offer/"
+DELETE_ORDER_URL = "listings/"
+ERROR_REGISTER_NOT_UNIQUE_EMAIL = "Почта уже используется"
+ERROR_EDIT_ORDER_WIHTOUT_AUTH = "Оффер не найден или у вас нет прав на его редактирование"
+AUTH_DATA = {"email": "owl1395@example.com", "password": "owl1395@example.com"}
+AUTH_DATA_SECOND_USER = {"email": "owl1396@example.com", "password": "owl1396@example.com"}
+CATEGORIES = ["Авто", "Книги", "Садоводство", "Хобби", "Технологии"]
+SUCCESSFUL_ORDER_DELETE_TEXT = "Объявление удалено успешно"
